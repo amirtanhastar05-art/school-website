@@ -1,0 +1,633 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: ui-sans-serif, system-ui, sans-serif;
+    scroll-behavior: smooth;
+}
+
+header {
+    width: 100%;
+    height: 100vh;
+    background-image: url(bg.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    position: relative;
+}
+
+.box {
+    width: 100%;
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0.58);
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 1;
+}
+
+nav {
+    width: 100%;
+    height: 15vh;
+    background-color: rgb(44, 44, 179);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 60px;
+    position: sticky;
+    top: 0px;
+    z-index: 9999;
+}
+
+/* LEFT SIDE */
+nav .left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    position: relative;
+}
+
+nav .left .circle {
+    width: 50px;
+    height: 50px;
+    background-color: white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+nav .left .circle span {
+    font-size: 24px;
+}
+
+nav .left div:nth-child(2) {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+nav h1 {
+    color: #fff;
+    font-family: ui-sans-serif, system-ui, sans-serif;
+    font-weight: 400;
+    font-size: 24px;
+}
+
+nav p {
+    color: #ffffffd8;
+    font-size: 14px;
+    position: relative;
+    left: 20px;
+    top: 4px;
+}
+
+/* RIGHT SIDE */
+nav .right ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+nav .right ul li a {
+    color: white;
+    text-decoration: none;
+    font-family: sans-serif;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+nav .right ul li a:hover {
+    color: #2b195e;
+}
+
+header main {
+    height: 70vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+}
+
+header main> :first-child {
+    font-size: 60px;
+    color: rgb(255, 255, 255);
+    font-weight: 400px;
+    font-family: ui-sans-serif, system-ui, sans-serif;
+    padding: 20px 0;
+}
+
+header main>span:nth-child(2) {
+    color: rgb(255, 255, 255);
+    font-family: ui-sans-serif, system-ui, sans-serif;
+    font-size: 24px;
+    font-weight: 400;
+}
+
+header main div {
+    display: flex;
+    position: relative;
+}
+
+header main button {
+    padding: 14px 25px;
+    color: white;
+    margin: 30px 3px;
+    border: none;
+    border-radius: 4px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+header main .btn-blue {
+    background-color: rgba(14, 14, 179, 0.836);
+    cursor: pointer;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+header main .btn-white {
+    color: black;
+    font-weight: bold;
+}
+
+header main button.btn-blue:hover {
+    background-color: rgb(62, 62, 184);
+}
+
+.container1 {
+    margin: 80px 0;
+}
+
+.container1 .first h2 {
+    text-align: center;
+    font-family: ui-sans-serif, system-ui, sans-serif;
+    color: rgb(24, 24, 209);
+    font-weight: 600;
+    font-size: 35px;
+}
+
+.container1 .first p {
+    color: oklch(0.446 0.03 2);
+    font-size: 20px;
+    font-family: ui-sans-serif, system-ui, sans-serif;
+    text-align: center;
+    margin-top: 20px;
+}
+
+.container1 .grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    width: 992px;
+    height: 384px;
+    gap: 50px;
+    margin: 80px auto;
+}
+
+.container1 .grid-items-right {
+    margin: auto;
+}
+
+.container1 .grid-items img {
+    width: 100%;
+    object-fit: cover;
+    height: 100%;
+    border-radius: 12px;
+}
+
+.container1 .grid-items-right {
+    margin: auto;
+}
+
+
+.container1 .grid-items-right h2 {
+    color: #1c3983;
+    font-size: 30px;
+    font-weight: 400;
+    margin-bottom: 16px;
+}
+
+.container1 .grid-items-right p {
+    color: #364153;
+    font-size: 16px;
+    font-weight: 400;
+    margin-bottom: 16px;
+    line-height: 24px;
+}
+
+.container1 .grid1 {
+    width: 992px;
+    height: 192px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    margin: auto;
+}
+
+.container1 .grid1 .box1 {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 15px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    border-radius: 4px;
+    width: 224px;
+    height: 192px;
+}
+
+.container1 .grid1 .box1 .circle {
+    background-color: #dbeafe;
+    width: 64px;
+    height: 64px;
+    border-radius: 50px;
+    position: relative;
+    left: 80px;
+    top: 30px;
+}
+
+.container1 .grid1 .box1 .circle svg {
+    position: relative;
+    top: 20px;
+    left: 19px;
+}
+
+.container1 .grid1 .box1 h4 {
+    color: #1c398e;
+    position: relative;
+    top: 45px;
+    text-align: center;
+    font-weight: 400;
+    margin-bottom: 8px;
+    font-size: 24px;
+}
+
+.container1 .grid1 .box1 p {
+    position: relative;
+    top: 35px;
+    text-align: center;
+    color: #4a5565;
+    font-size: 16px;
+    margin-top: 15px;
+}
+
+
+.container2 {
+    margin: 130px 100px;
+}
+
+.container2 .text {
+    margin-bottom: 64px;
+    text-align: center;
+}
+
+.container2 .text h2 {
+    font-size: 36px;
+    color: #1c3983;
+    margin-bottom: 16px;
+    font-weight: 400;
+}
+
+.container2 .text p {
+    font-size: 20px;
+    font-weight: 400;
+    color: #4a5565;
+}
+
+.container2 .grid2 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.container2 .grid2 .box2 {
+    width: 360px;
+    height: 234px;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 8px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    padding: 25px;
+    border: 1px solid rgba(128, 128, 128, 0.247);
+    margin-top: 20px;
+}
+
+
+.container2 .grid2 .box2 .square {
+    width: 56px;
+    height: 56px;
+    background-color: #dbeafe;
+    border-radius: 4px;
+}
+
+.container2 .grid2 .box2 .square svg {
+    position: relative;
+    top: 14px;
+    left: 14px;
+}
+
+.container2 .grid2 .box2 h3 {
+    color: #1c398e;
+    font-size: 20px;
+    margin: 12px 0;
+    font-weight: 400;
+}
+
+.container2 .grid2 .box2 p {
+    color: #4a5565;
+    font-size: 16px;
+    line-height: 24px;
+}
+
+.container3 {
+    margin: 130px 160px;
+}
+
+.container3 .text {
+    margin-bottom: 64px;
+    text-align: center;
+}
+
+.container3 .text h2 {
+    font-size: 36px;
+    color: #1c3983;
+    margin-bottom: 16px;
+    font-weight: 400;
+}
+
+.container3 .text p {
+    font-size: 20px;
+    font-weight: 400;
+    color: #4a5565;
+}
+
+.container3 .grid3 {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+}
+
+.container3 .grid3 .box3 {
+    width: 224px;
+    height: 384px;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 8px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    padding: 25px;
+    border: 1px solid rgba(128, 128, 128, 0.247);
+    margin-top: 20px;
+}
+
+.container3 .grid3 .box3 img {
+    width: 224px;
+    height: 256px;
+    object-fit: cover;
+    border-radius: 8px;
+    overflow: hidden;
+    position: relative;
+    right: 24px;
+    bottom: 24px;
+}
+
+.container3 .grid3 .box3 h3 {
+    color: #1c3983;
+    font-weight: 400;
+    font-size: 20px;
+    margin-bottom: 4px;
+}
+
+.container3 .grid3 .text p {
+    font-size: 16px;
+    color: #4a5565;
+    margin-bottom: 6px;
+}
+
+.container4 {
+    margin: 100px 112px;
+}
+
+.container4 .box4 {
+    width: 768px;
+    height: 280px;
+    margin: 0 auto;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-radius: 8px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    padding: 30px;
+}
+
+.container4 .box4 h3 {
+    color: #1c3983;
+    font-weight: 400;
+    font-size: 24px;
+    text-align: center;
+    margin-bottom: 16px;
+}
+
+.container4 .box4 ul {
+    list-style: none;
+}
+
+.container4 .box4 ul li {
+    font-size: 16px;
+    color: #364153;
+    line-height: 44px;
+}
+
+.container4 .box4 ul li::before {
+    content: "✔";
+    color: blue;
+    position: relative;
+    margin: 0 20px;
+}
+
+
+.container5 .text {
+    margin-bottom: 64px;
+    text-align: center;
+}
+
+.container5 .text h2 {
+    font-size: 36px;
+    color: #1c3983;
+    margin-bottom: 16px;
+    font-weight: 400;
+}
+
+.container5 .text p {
+    font-size: 20px;
+    font-weight: 400;
+    color: #4a5565;
+    line-height: 30px;
+}
+
+.container5 {
+    margin: 0 145px;
+}
+
+.container5 .grid5 {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    margin: 0 auto;
+}
+
+.container5 .box5 {
+    width: 480px;
+    height: 280px;
+    border: 1px solid rgba(71, 40, 40, 0.39);
+    margin: 20px 0;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-radius: 8px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    padding: 24px;
+}
+
+.container5 .box5 h3 {
+    text-align: left;
+    color: oklch(.379 .146 265.522);
+    font-size: 24px;
+    margin-bottom: 16px;
+    font-weight: 400;
+}
+
+.container5 .box5 .inform {
+    text-align: left;
+    display: flex;
+    align-items: center;
+    line-height: 38px;
+}
+
+.container5 .box5 .inform svg {
+    position: relative;
+    right: 10px;
+}
+
+.container5 .box5 .inform span {
+    font-size: 16px;
+    color: #4a5565;
+}
+
+
+.container6 {
+    /* background-color: #fbf9fa; */
+    margin: 100px 80px;
+}
+
+.container6 .text h2 {
+    font-size: 36px;
+    color: #1c3983;
+    margin-bottom: 16px;
+    font-weight: 400;
+    text-align: center;
+}
+
+.container6 .text p {
+    font-size: 20px;
+    font-weight: 400;
+    color: #4a5565;
+    line-height: 30px;
+    text-align: center;
+}
+
+.container6 .grid6 {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.container6 .information .square {
+    background-color: rgb(219, 234, 254);
+    height: 50px;
+    width: 50px;
+    border-radius: 6px;
+}
+
+
+.container6 .information .square svg {
+    position: relative;
+    top: 12px;
+    left: 12px
+}
+
+.container6 .information h3 {
+    color: #1c3983;
+    font-weight: 400;
+    font-size: 24px;
+    text-align: center;
+    margin-bottom: 16px;
+    position: relative;
+    right: 180px;
+    bottom: 60px;
+}
+
+.container6 .box6 {
+  width: 472px;
+    height: 606px;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 8px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    padding: 32px;
+}
+
+.container6 .box6 h3{
+    font-size: 24px;
+    font-weight: 400;
+    color: #1c398e;
+    margin-bottom: 24px;
+}
+
+.container6 .box6 form p{
+    font-size: 16px;
+    margin-bottom: 8px;
+    color: #4a5565;
+}
+
+.container6 .box6 form input{
+    padding: 8px 16px;
+    width: 408px;
+    height: 42px;
+    border: 1px solid #d1d5dc;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+.container6 .box6 form textarea{
+    padding: 8px 16px;
+    width: 408px;
+    border: 1px solid #d1d5dc;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+.container6 .box6 form button{
+    padding: 8px 16px;
+    width: 408px;
+    height: 48px;
+    border: 1px solid #d1d5dc;
+    border-radius: 12px;
+    color: white;
+    font-size: 16px;
+    background-color: #155dfc;
+    transition: 0.15s;
+    font-size: 16px;
+}
+
+.container6 .box6 form button:hover{
+    background-color: #1447e6;
+}
+
+
+
+
+
+
+
